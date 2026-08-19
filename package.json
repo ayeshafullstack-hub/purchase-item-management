@@ -1,0 +1,30 @@
+{
+  "name": "purchase-item-management",
+  "version": "1.0.0",
+  "description": "Full-stack Purchase Item Management application using Node.js, MySQL, HTML, CSS, and JavaScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ayeshafullstack-hub/purchase-item-management.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ayeshafullstack-hub/purchase-item-management/issues"
+  },
+  "homepage": "https://github.com/ayeshafullstack-hub/purchase-item-management#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mysql2": "^3.23.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

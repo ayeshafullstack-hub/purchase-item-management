@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Purchase Item Management</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+    <div class="container">
+
+
+        <!-- ====================================
+             Header
+        ===================================== -->
+
+        <header class="page-header">
+
+            <h1>
+                Purchase Item Management
+            </h1>
+
+            <p>
+                Manage purchases and their items
+            </p>
+
+        </header>
+
+
+        <!-- ====================================
+             Purchase Form
+        ===================================== -->
+
+        <section class="form-section">
+
+            <h2>
+                Add Purchase Items
+            </h2>
+
+
+            <form id="itemForm">
+
+
+                <!-- Purchase Date -->
+
+                <div class="form-group purchase-date-group">
+
+                    <label for="purchaseDate">
+                        Purchase Date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="purchaseDate"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- ====================================
+                     Items Container
+                ===================================== -->
+
+                <div id="itemsContainer">
+
+
+                    <!-- Initial Item Row -->
+
+                    <div class="item-row">
+
+
+                        <!-- Item Name -->
+
+                        <div class="form-group">
+
+                            <label for="item-name">
+                                Item Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="item-name"
+                                class="item-name"
+                                placeholder="Enter item name"
+                                maxlength="100"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- Item Type -->
+
+                        <div class="form-group">
+
+                            <label for="item-type">
+                                Item Type
+                            </label>
+
+                            <select
+                                id="item-type"
+                                class="item-type"
+                                required
+                            >
+
+                                <option value="">
+                                    Select type
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- Stock -->
+
+                        <div class="form-group stock-group">
+
+                            <label>
+
+                                <input
+                                    type="checkbox"
+                                    class="stock-available"
+                                    checked
+                                >
+
+                                <span>
+                                    Stock Available
+                                </span>
+
+                            </label>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+                <!-- ====================================
+                     Form Actions
+                ===================================== -->
+
+                <div class="form-actions">
+
+
+                    <!-- Add Another Item -->
+
+                    <button
+                        type="button"
+                        id="addItemButton"
+                        class="secondary-button"
+                    >
+                        + Add Another Item
+                    </button>
+
+
+                    <!-- Create Purchase -->
+
+                    <button
+                        type="submit"
+                        class="primary-button"
+                    >
+                        Create Purchase
+                    </button>
+
+
+                </div>
+
+
+            </form>
+
+        </section>
+
+
+        <!-- ====================================
+             Items Table
+        ===================================== -->
+
+        <section class="table-section">
+
+            <h2>
+                Items
+            </h2>
+
+
+            <!-- Responsive table wrapper -->
+
+            <div class="table-wrapper">
+
+                <table>
+
+
+                    <!-- Table Header -->
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                ID
+                            </th>
+
+                            <th>
+                                Purchase ID
+                            </th>
+
+                            <th>
+                                Item Name
+                            </th>
+
+                            <th>
+                                Type
+                            </th>
+
+                            <th>
+                                Purchase Date
+                            </th>
+
+                            <th>
+                                Stock
+                            </th>
+
+                            <th>
+                                Actions
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <!-- Table Body -->
+
+                    <tbody id="itemsTableBody">
+
+                        <tr>
+
+                            <td colspan="7">
+                                No items available
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+    </div>
+
+
+    <!-- ====================================
+         JavaScript
+    ===================================== -->
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
